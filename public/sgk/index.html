@@ -1,0 +1,797 @@
+﻿<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta name="robots" content="all">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+    <meta name="renderer" content="webkit">
+    <meta name="referrer" content="always">
+    <meta name="applicable-device" content="pc,mobile">
+    <meta name="author" content="2025社工库数据在线查询网站">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>
+      社工库查询在线 - 社交数据挖掘查询工具 - 2025社工库数据在线查询网站
+    </title>
+    <meta name="Keywords" content="社工库">
+    <meta name="description" content="社工库提供2025年最新telegram机器人在线查询工具,微信查手机号、支付宝收款码查实名人、抖音好友手机号提取、快手实名人查询、QQ号查微信号手机号、淘宝美团京东拼多多购物记录及收货人地址查询等个人社交账号信息查询服务，同时移动联通电信运营商手机定位查询、财产信息查询、聊天记录查询。">
+    <link href="/sgk/static/css/style3.css" type="text/css" rel="stylesheet">
+    <link rel="shortcut icon" href="/sgk/favicon.ico">
+    <style>
+      @media (max-width: 576px) {
+        .ads {
+          padding-top: 5rem;
+          padding-top: 5rem;
+        }
+      }
+      .notice_list ul {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        animation: scroll-up 10s infinite; /* 使用动画实现滚动效果，5s为每条信息停留时间 */
+        animation-timing-function: steps(1, end);
+      }
+      .notice_list li {
+        height: 30px;
+      }
+      .top_notice ul li a {
+        color: #ff3333;
+      }
+      @keyframes scroll-up {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-30px); /* 两条信息的总高度 */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="nav_home">
+      <div class="container head_box">
+        <hgroup class="logo-site head_left">
+          <p class="site-title">
+            <a href="">
+              <img src="/sgk/static/picture/logo.png" title="挖数据提供安全、稳定的数据服务" class="logo-img img">
+            </a>
+          </p>
+        </hgroup>
+        <div class="home_phone float-left h5_none">
+          <div class="float-left">
+            <p class="font-weight-bold">本站查询数据</p>
+            <p class="text_red font-weight-bold">不可公开传播</p>
+          </div>
+        </div>
+        <div class="nav_list">
+          <span style="clear: both"></span>
+          <span class="login_btn float-right">
+            <!-- <a
+              class="btn btn-primary text-white"
+              href="out.php"
+              target="_blank"
+              style="background-color: #ff0000; border-color: #ff0000"
+              >申请退款</a
+            > -->
+            <a class="btn btn-primary text-white" href="/sgk/help.html" target="_blank">常见问题</a>
+          </span>
+          <div style="clear: both"></div>
+        </div>
+      </div>
+    </div>
+    <!--通知-->
+    <div class="h5_none top_notice">
+      <span class="icon-cast">【公告】：</span>
+      <div class="notice_list">
+        <ul>
+          <li>
+            <a>查询数据需要挖掘并不能实时获取到数据,一般会在30分钟内将数据发到你的邮箱！</a>
+          </li>
+          <li>
+            <a>重金寻求律师事务所、法务公司、催收公司、公安、刑侦、反诈、银行、运营商、快递等源头公司内部人员匿名合作！</a>
+          </li>
+        </ul>
+      </div>
+      <div style="clear: both"></div>
+    </div>
+    <!--主要内容-->
+    <div class="contain_box api_store">
+      <div class="api_stores">
+        <!--分类-->
+        <div class="api_order">
+          <div class="api_title mb_15 font_15">
+            <ul>
+              <li class="hand"><a href="" class="cur">全部</a></li>
+              <li class="hand"><a href="/sgk?category=其它查询">其它查询</a></li>
+              <li class="hand"><a href="/sgk?category=定位地址">定位地址</a></li>
+              <li class="hand"><a href="/sgk?category=财产相关">财产相关</a></li>
+              <li class="hand"><a href="/sgk?category=身份相关">身份相关</a></li>
+              <li class="hand"><a href="/sgk?category=通讯相关">通讯相关</a></li>
+              <div style="clear: both"></div>
+            </ul>
+          </div>
+          <div class="head-type float-right h5_none">
+            <form action="index.html" method="get">
+              <div class="search form-group float-left">
+                <input type="search" name="key" class="form-control" placeholder="请输入查询名称">
+              </div>
+              <input type="submit" class="btn btn-primary float-left searchs ml_15" value="搜索">
+            </form>
+          </div>
+          <div style="clear: both"></div>
+        </div>
+        <div class="api_tool">
+          <ul class="member_m20">
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/酒店.png" title="查询个人开房记录" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/1" class="font-weight-bold ellipsis1" title="查询个人开房记录" target="_blank">查询个人开房记录</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/1" title="查询个人开房记录">社工库-查询开房记录需要提供身份证号,只能查询最近3年内的酒店入住记录,一般30分钟出结果。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 20.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/手机.png" title="移动联通电信机主实名信息查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/2" class="font-weight-bold ellipsis1" title="移动联通电信机主实名信息查询" target="_blank">移动联通电信机主实名信息查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/2" title="移动联通电信机主实名信息查询">社工库-目前只支持中国大陆手机号必须移动联通电信三网的手机号,不支持广电手机号,因为数据库后还没的打通,需要一些时间才可以查询。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/手机2.png" title="查询个人名下手机号码" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/3" class="font-weight-bold ellipsis1" title="查询个人名下手机号码" target="_blank">查询个人名下手机号码</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/3" title="查询个人名下手机号码">需要提供被查询人的身份证号,目前支持电信、移动、联通、广电的电话号码，已经注销的手机号不会显示在查询结果中。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/手机.png" title="查询手机号码通话记录" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/4" class="font-weight-bold ellipsis1" title="查询手机号码通话记录" target="_blank">查询手机号码通话记录</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/4" title="查询手机号码通话记录">目前查询通话记录只能查询最近3个月的记录，只支持移动、联通、电信手机号，暂不支持广电手机号</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/手机2.png" title="快手号反查手机号码机主信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/5" class="font-weight-bold ellipsis1" title="快手号反查手机号码机主信息" target="_blank">快手号反查手机号码机主信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/5" title="快手号反查手机号码机主信息">即知道快手号，查出此号的身份证正面信息。包括姓名，身份证号，身份证地址。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/户籍.png" title="个人户籍查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/8" class="font-weight-bold ellipsis1" title="个人户籍查询" target="_blank">个人户籍查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/8" title="个人户籍查询">需要条件：身份证号码
+                    个人户籍，即身份证信息。查询结果是身份证正面信息，包括头像，姓名，民族，户籍地址。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/户籍.png" title="个人的全页户籍查询包括家人" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/9" class="font-weight-bold ellipsis1" title="个人的全页户籍查询包括家人" target="_blank">个人的全页户籍查询包括家人</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/9" title="个人的全页户籍查询包括家人">需要条件：身份证号码
+                    户口本全户页，专业名词叫“户口本索引页”，一般简称“全户”。要查全户，需要你提供其中一个家庭成员的身份证号。样板如图所示，出其中之一。社工库-</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/婚姻.png" title="查询个人婚姻记录婚姻情况" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/10" class="font-weight-bold ellipsis1" title="查询个人婚姻记录婚姻情况" target="_blank">查询个人婚姻记录婚姻情况</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/10" title="查询个人婚姻记录婚姻情况">查询婚姻记录，需要提供身份证号。
+                    目前判断一个人是否已婚或者离婚，以及配偶的信息（姓名和身份证号），查询婚姻记录是最直接的方法。社工库-</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 12.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/股东.png" title="公司股东信息查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/11" class="font-weight-bold ellipsis1" title="公司股东信息查询" target="_blank">公司股东信息查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/11" title="公司股东信息查询">也可以出股东的信息，只要占股，哪怕是1%，也可以出其身份证资料。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 15.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/逃犯.png" title="在逃犯罪人员查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/12" class="font-weight-bold ellipsis1" title="在逃犯罪人员查询" target="_blank">在逃犯罪人员查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/12" title="在逃犯罪人员查询">查询在逃/犯罪记录，需要提供身份证号。
+                  </a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 30.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/学历.png" title="个人学历信息查询学籍查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/13" class="font-weight-bold ellipsis1" title="个人学历信息查询学籍查询" target="_blank">个人学历信息查询学籍查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/13" title="个人学历信息查询学籍查询">学籍查询，提供身份证号码，可查现就读于哪所大学。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 12.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/定位.png" title="通过手机定位查询具体位置" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/14" class="font-weight-bold ellipsis1" title="通过手机定位查询具体位置" target="_blank">通过手机定位查询具体位置</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/14" title="通过手机定位查询具体位置">手机定位，原理是利用手机号码停留在基站的信息查询其定位。需要你提供手机号码。按次收费。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 12.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/快递.png" title="快递收货地址等信息查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/15" class="font-weight-bold ellipsis1" title="快递收货地址等信息查询" target="_blank">快递收货地址等信息查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/15" title="快递收货地址等信息查询">多地址默认出2个快递的最新地址：圆通、邮政。查询时间1-2天，需要提供电话号码。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/身份.png" title="查询个人人际关系大关联信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/16" class="font-weight-bold ellipsis1" title="查询个人人际关系大关联信息" target="_blank">查询个人人际关系大关联信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/16" title="查询个人人际关系大关联信息">想要查询大关联，需要提供他的身份证号。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/社保.png" title="查个人工作单位+社保余额" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/17" class="font-weight-bold ellipsis1" title="查个人工作单位+社保余额" target="_blank">查个人工作单位+社保余额</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/17" title="查个人工作单位+社保余额">查工作单位，需要身份证号。默认出工作单位的途径是出社保详单。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/找人.png" title="模糊找人-通过大概信息找到精准信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/18" class="font-weight-bold ellipsis1" title="模糊找人-通过大概信息找到精准信息" target="_blank">模糊找人-通过大概信息找到精准信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/18" title="模糊找人-通过大概信息找到精准信息">模糊找人，即只知道不确定信息，根据已有的信息查找人。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/外卖.png" title="个人外卖收货地址查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/19" class="font-weight-bold ellipsis1" title="个人外卖收货地址查询" target="_blank">个人外卖收货地址查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/19" title="个人外卖收货地址查询">查询美团外卖和饿了吗地址，需要提供手机号。查询前，请确认此手机号是其常用手机号。内容包括收货地址，下单时间，支付方式。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/汽车.png" title="车辆行驶轨迹查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/20" class="font-weight-bold ellipsis1" title="车辆行驶轨迹查询" target="_blank">车辆行驶轨迹查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/20" title="车辆行驶轨迹查询">要查询车辆轨迹，需要提供的信息是车牌号。目前的车辆轨迹默认出市区版本。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 30.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/宽带.png" title="个人宽带安装的地址查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/21" class="font-weight-bold ellipsis1" title="个人宽带安装的地址查询" target="_blank">个人宽带安装的地址查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/21" title="个人宽带安装的地址查询">想要查宽带地址，需要提供对方身份证号或者手机号码。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/出行.png" title="个人飞机、动车查询行程记录" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/22" class="font-weight-bold ellipsis1" title="个人飞机、动车查询行程记录" target="_blank">个人飞机、动车查询行程记录</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/22" title="个人飞机、动车查询行程记录">查询境内的飞机、火车记录，不包含境内飞境外的航班，如果要查国际航班记录，请看下一个项目——出入境记录。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 15.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/出入境.png" title="个人出入境信息查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/23" class="font-weight-bold ellipsis1" title="个人出入境信息查询" target="_blank">个人出入境信息查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/23" title="个人出入境信息查询">想要查出入境记录，可以查这个，提供身份证号码或者护照号，两者信息互为转换。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 18.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/轨迹.png" title="人物轨迹查询具体用什么交通工具去什么地方" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/24" class="font-weight-bold ellipsis1" title="人物轨迹查询具体用什么交通工具去什么地方" target="_blank">人物轨迹查询具体用什么交通工具去什么地方</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/24" title="人物轨迹查询具体用什么交通工具去什么地方">要查人物轨迹，需要提供身份证号。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 20.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/护照.png" title="个人护照查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/25" class="font-weight-bold ellipsis1" title="个人护照查询" target="_blank">个人护照查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/25" title="个人护照查询">根据个人护照号查身份证号码，关联户籍其他亲属信息</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 12.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/房产.png" title="查询某个人名下所有房产" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/26" class="font-weight-bold ellipsis1" title="查询某个人名下所有房产" target="_blank">查询某个人名下所有房产</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/26" title="查询某个人名下所有房产">默认是有房都全出。签发单位是不动产登记中心。名下房业务比较特殊，查空不收费，查到后收费。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 20.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/汽车.png" title="查询某个人名下所有车辆信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/27" class="font-weight-bold ellipsis1" title="查询某个人名下所有车辆信息" target="_blank">查询某个人名下所有车辆信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/27" title="查询某个人名下所有车辆信息">通过车主身份信息查询名下所有车辆信息，提供车主身份证号，可以查其名下车牌和车辆大概情况。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/出行.png" title="车辆档案查询详情" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/28" class="font-weight-bold ellipsis1" title="车辆档案查询详情" target="_blank">车辆档案查询详情</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/28" title="车辆档案查询详情">查车档，需要提供这三者之一：车主身份证号，车牌号，车档编号。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/银行卡.png" title="通过身份证查询对方银行卡数量+余额" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/29" class="font-weight-bold ellipsis1" title="通过身份证查询对方银行卡数量+余额" target="_blank">通过身份证查询对方银行卡数量+余额</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/29" title="通过身份证查询对方银行卡数量+余额">案例中有的银行都可以出卡里的余额，除此之外，对公账户也可以出余额</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 7.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/银行卡.png" title="某个银行卡卡号流水详情查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/30" class="font-weight-bold ellipsis1" title="某个银行卡卡号流水详情查询" target="_blank">某个银行卡卡号流水详情查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/30" title="某个银行卡卡号流水详情查询">查银行流水，需要提供银行卡号。可查询具体详情</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 7.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="查询微信聊天记录具体内容查小三利器-纯文字版" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/31" class="font-weight-bold ellipsis1" title="查询微信聊天记录具体内容查小三利器-纯文字版" target="_blank">查询微信聊天记录具体内容查小三利器-纯文字版</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/31" title="查询微信聊天记录具体内容查小三利器-纯文字版">微信聊天记录，可语音转文字，只要在线，直接秒出</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/银行卡.png" title="未知司法冻结原因查询详情具体情况" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/32" class="font-weight-bold ellipsis1" title="未知司法冻结原因查询详情具体情况" target="_blank">未知司法冻结原因查询详情具体情况</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/32" title="未知司法冻结原因查询详情具体情况">我们提供专业的司法冻结查询业务，帮助客户快速准确地获取司法冻结信息，并提供详细的查询报告，确保客户的合法权益得到保障。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 15.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="通过微信号查询对应的手机号" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/33" class="font-weight-bold ellipsis1" title="通过微信号查询对应的手机号" target="_blank">通过微信号查询对应的手机号</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/33" title="通过微信号查询对应的手机号">通过微信号反查微信绑定的手机号，带历史绑定的手机号，有几个出几个。
+                  </a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/征信.png" title="人民银行征信查询无需个人授权" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/34" class="font-weight-bold ellipsis1" title="人民银行征信查询无需个人授权" target="_blank">人民银行征信查询无需个人授权</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/34" title="人民银行征信查询无需个人授权">人民银行详细版征信记录
+                  </a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/抖音.png" title="抖音号反查好友手机号信息或手机号反查抖音号" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/35" class="font-weight-bold ellipsis1" title="抖音号反查好友手机号信息或手机号反查抖音号" target="_blank">抖音号反查好友手机号信息或手机号反查抖音号</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/35" title="抖音号反查好友手机号信息或手机号反查抖音号">抖音反查，需提供好友抖音号或者手机号</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 7.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="微信转账红包流水记录查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/36" class="font-weight-bold ellipsis1" title="微信转账红包流水记录查询" target="_blank">微信转账红包流水记录查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/36" title="微信转账红包流水记录查询">提供微信号进行查询该账号的流水</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 13.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="微信好友提取" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/37" class="font-weight-bold ellipsis1" title="微信好友提取" target="_blank">微信好友提取</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/37" title="微信好友提取">微信好友提取，需提供对方微信号</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/征信.png" title="人行详细版征信查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/38" class="font-weight-bold ellipsis1" title="人行详细版征信查询" target="_blank">人行详细版征信查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/38" title="人行详细版征信查询">提供姓名身份证号即可查询人行详版征信</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="微信聊天记录查询-带头像和昵称还有对方微信号" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/39" class="font-weight-bold ellipsis1" title="微信聊天记录查询-带头像和昵称还有对方微信号" target="_blank">微信聊天记录查询-带头像和昵称还有对方微信号</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/39" title="微信聊天记录查询-带头像和昵称还有对方微信号">提供微信号进行查询该号的聊天记录，带头像和昵称还有对方微信号</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 20.50</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/人脸.png" title="通过一张照片人脸识别找人" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/40" class="font-weight-bold ellipsis1" title="通过一张照片人脸识别找人" target="_blank">通过一张照片人脸识别找人</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/40" title="通过一张照片人脸识别找人">提供一张照片，即可查询相似度最高的人的信息</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/外卖.png" title="美团饿了么记录查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/41" class="font-weight-bold ellipsis1" title="美团饿了么记录查询" target="_blank">美团饿了么记录查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/41" title="美团饿了么记录查询">美团饿了么记录查询，包括下单地址和订单信息</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="微信号反查实名信息+手机号+绑定银行卡" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/42" class="font-weight-bold ellipsis1" title="微信号反查实名信息+手机号+绑定银行卡" target="_blank">微信号反查实名信息+手机号+绑定银行卡</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/42" title="微信号反查实名信息+手机号+绑定银行卡">微信号反查实名信息+手机号+绑定银行卡</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/京东.png" title="京东购物记录查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/43" class="font-weight-bold ellipsis1" title="京东购物记录查询" target="_blank">京东购物记录查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/43" title="京东购物记录查询">京东购物记录查询，你想要的信息都有</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/二维码.png" title="支付宝收款码反查实名信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/44" class="font-weight-bold ellipsis1" title="支付宝收款码反查实名信息" target="_blank">支付宝收款码反查实名信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/44" title="支付宝收款码反查实名信息">支付宝收款码反查对方身份信息</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="社工库-微信反查QQ、手机" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/45" class="font-weight-bold ellipsis1" title="社工库-微信反查QQ、手机" target="_blank">社工库-微信反查QQ、手机</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/45" title="社工库-微信反查QQ、手机">社工库-通过知道微信号反查QQ号、手机号，带历史绑定的手机号，有几个出几个。</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/医院.png" title="查询医院病例" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/46" class="font-weight-bold ellipsis1" title="查询医院病例" target="_blank">查询医院病例</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/46" title="查询医院病例">查询医院病例，查询女友有没有做过人流或得过什么性病</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 15.80</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/支付宝.png" title="查询支付宝账号流水" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/47" class="font-weight-bold ellipsis1" title="查询支付宝账号流水" target="_blank">查询支付宝账号流水</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/47" title="查询支付宝账号流水">查询支付宝流水，通过支付宝号或者相应的手机号查询流水</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 18.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/微信.png" title="社工库-查询微信收款码实名信息" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/48" class="font-weight-bold ellipsis1" title="社工库-查询微信收款码实名信息" target="_blank">社工库-查询微信收款码实名信息</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/48" title="社工库-查询微信收款码实名信息">社工库-查询微信收款码，通过微信收款码反查相应的实名信息</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 10.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/短信.png" title="手机短信内容查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/49" class="font-weight-bold ellipsis1" title="手机短信内容查询" target="_blank">手机短信内容查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/49" title="手机短信内容查询">通过一个手机号码，即可查询对应的发送人信息，接收时间，短信内容，接收人</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 99.85</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/淘宝.png" title="淘宝购物记录查询" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/50" class="font-weight-bold ellipsis1" title="淘宝购物记录查询" target="_blank">淘宝购物记录查询</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/50" title="淘宝购物记录查询">轻松查询购物历史，包括购买的商品详细信息、交易时间，详细地址</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 5.00</ss>
+                </p>
+              </div>
+            </li>
+            <li class="shadows rote animated swing">
+              <img class="tool_img hand" src="/sgk/static/picture/qq2.png" title="QQ好友提取" style="width: 50px">
+              <div style="float: right; width: 80%">
+                <a href="/sgk/55" class="font-weight-bold ellipsis1" title="QQ好友提取" target="_blank">QQ好友提取</a>
+                <p class="text-left text_dark font_12" style="clear: both">
+                  <a class="ellipsis2" href="/sgk/55" title="QQ好友提取">QQ好友提取，需提供要查目标的QQ号或者手机号</a>
+                </p>
+                <p>
+                  <ss class="text-warning type font-weight-bold">$ 8.00</ss>
+                </p>
+              </div>
+            </li>
+            <div style="clear: both" class="link"></div>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!--共用底部-->
+    <div class="footer">
+      <div class="contain_box" style="background: none">
+        <div class="footer_list">
+          <div style="clear: both"></div>
+          <div class="copyright">
+            <a href="">社工库</a>@版权所有: © 2018-2025
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--右侧导航-->
+    <div class="menu-right">
+      <div class="menu_list">
+        <div class="menu_bg h5_none"></div>
+        <ul class="menu-right-btns">
+          <li class="go_top">
+            <span class="icon icon-up" title="返回顶部"></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+<script src="/assets/common/js/idjs.js"></script>
+<script src="/assets/common/js/translate.js"></script>
+    <script>
+      var goTopBtn = document.querySelector('.go_top');
+      // 添加点击事件监听
+      goTopBtn.addEventListener('click', function () {
+        // 让页面滚动到顶部
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth', // 平滑滚动
+        });
+      });
+    </script>
+
+    <script>
+      (function () {
+        function c() {
+          var b = a.contentDocument || a.contentWindow.document;
+          if (b) {
+            var d = b.createElement('script');
+            d.innerHTML =
+              "window.__CF$cv$params={r:'8d242c6489cf6e40',t:'MTcyODg3MzI5OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName('head')[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement('iframe');
+          a.height = 1;
+          a.width = 1;
+          a.style.position = 'absolute';
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = 'none';
+          a.style.visibility = 'hidden';
+          document.body.appendChild(a);
+          if ('loading' !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener('DOMContentLoaded', c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              'loading' !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+</body>
+</html>

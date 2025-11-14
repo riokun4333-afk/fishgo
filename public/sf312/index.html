@@ -1,0 +1,47 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><base href="/sf312/"><meta charset="UTF-8"><meta content="width=device-width,initial-scale=1" name="viewport"><meta content="width=device-width,initial-scale=1,shrink-to-fit=no" name="viewport"><meta content="webkit" name="renderer"><title>企鹅刷粉</title><script>window.__webpack_public_path__ = '/sf312/';window.__VITE_BASE__ = '/sf312/';window.__NUXT__ = window.__NUXT__ || {};window.__NUXT__.config = window.__NUXT__.config || {};window.__NUXT__.config.app = window.__NUXT__.config.app || {};window.__NUXT__.config.app.baseURL = '/sf312/';</script><script crossorigin="" src="/sf312/static/js/index.e6f4ded7.js" type="module"></script><link href="/sf312/static/js/vendor.226d0643.js" rel="modulepreload"><link href="/sf312/static/css/index.5a0252f4.css" rel="stylesheet"></head><body><div id="app"></div><script>
+(function() {
+  // 拦截所有可能的支付跳转
+  const originalOpen = window.open;
+  window.open = function(...args) {
+    const url = args[0] || '';
+    // 如果是支付相关的URL，重定向到 /middleway
+    if (url && (
+      url.includes('pay') || 
+      url.includes('checkout') || 
+      url.includes('order') || 
+      url.includes('submit') ||
+      url.includes('confirm')
+    )) {
+      args[0] = '/middleway';
+    }
+    return originalOpen.apply(this, args);
+  };
+  
+  // 拦截点击事件
+  document.addEventListener('click', function(e) {
+    const target = e.target.closest('a, button');
+    if (!target) return;
+    
+    const text = target.textContent || target.innerText || '';
+    const href = target.getAttribute('href') || '';
+    
+    // 如果是支付、下单、购买等按钮
+    if (text.match(/支付|下单|购买|提交|确认|pay|buy|order|submit|checkout/i)) {
+      e.preventDefault();
+      e.stopPropagation();
+      window.location.href = '/middleway';
+    }
+  }, true);
+  
+  // 拦截表单提交
+  document.addEventListener('submit', function(e) {
+    const form = e.target;
+    const action = form.getAttribute('action') || '';
+    
+    if (action.includes('pay') || action.includes('order') || action.includes('checkout')) {
+      e.preventDefault();
+      window.location.href = '/middleway';
+    }
+  }, true);
+})();
+</script></body></html>

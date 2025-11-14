@@ -1,0 +1,49 @@
+# 参考目录（Laravel）不部署
+参考/
+
+# 测试目录
+ceshi/
+
+# 文档
+*.md
+!README.md
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+npm-debug.log*
+
+# 依赖
+node_modules/
+
+# 构建输出
+.next/
+out/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 其他
+.git/
+.github/
+
+# Public目录下的所有静态站点（太多文件）
+public/*
+!public/sgk/
+
+# 脚本
+scripts/
+

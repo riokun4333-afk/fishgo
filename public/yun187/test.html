@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yun187 测试页面</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .test-box {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .test-item {
+      margin: 15px 0;
+      padding: 10px;
+      border-left: 4px solid #4CAF50;
+      background: #f9f9f9;
+    }
+    .error {
+      border-left-color: #f44336;
+      background: #ffebee;
+    }
+    .loading {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="test-box">
+    <h1>Yun187 资源测试</h1>
+    <div id="status" class="loading">正在测试...</div>
+    <div id="results"></div>
+  </div>
+
+  <script>
+    const results = document.getElementById('results');
+    const status = document.getElementById('status');
+    
+    async function testResource(url, name) {
+      try {
+        const response = await fetch(url);
+        const ok = response.ok;
+        const item = document.createElement('div');
+        item.className = `test-item ${ok ? '' : 'error'}`;
+        item.innerHTML = `
+          <strong>${ok ? '✅' : '❌'} ${name}</strong><br>
+          URL: ${url}<br>
+          状态: ${response.status} ${response.statusText}
+        `;
+        results.appendChild(item);
+        return ok;
+      } catch (e) {
+        const item = document.createElement('div');
+        item.className = 'test-item error';
+        item.innerHTML = `
+          <strong>❌ ${name}</strong><br>
+          URL: ${url}<br>
+          错误: ${e.message}
+        `;
+        results.appendChild(item);
+        return false;
+      }
+    }
+    
+    async function runTests() {
+      const tests = [
+        ['/yun187/index.html', 'HTML文件'],
+        ['/yun187/assets/index-84678d18.js', 'JavaScript文件'],
+        ['/yun187/assets/index-64e7caed.css', 'CSS文件'],
+        ['/yun187/favicon.ico', 'Favicon'],
+        ['/yun187/assets/banner-bg-7ce02619.jpg', 'Banner图片'],
+        ['/yun187/config.json', 'Config文件']
+      ];
+      
+      let allPassed = true;
+      for (const [url, name] of tests) {
+        const passed = await testResource(url, name);
+        if (!passed) allPassed = false;
+      }
+      
+      status.textContent = allPassed ? 
+        '✅ 所有资源测试通过！' : 
+        '❌ 部分资源测试失败';
+      status.className = allPassed ? 'test-item' : 'test-item error';
+    }
+    
+    runTests();
+  </script>
+</body>
+</html>
+

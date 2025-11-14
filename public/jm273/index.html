@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="zh-CN"><head><base href="/jm273/"><meta charset="UTF-8"><meta content="width=device-width,initial-scale=1" name="viewport"><meta content="width=device-width,initial-scale=1,shrink-to-fit=no" name="viewport"><meta content="webkit" name="renderer"><title>企鹅接码</title><script>window.__webpack_public_path__ = '/jm273/';window.__VITE_BASE__ = '/jm273/';window.__NUXT__ = window.__NUXT__ || {};window.__NUXT__.config = window.__NUXT__.config || {};window.__NUXT__.config.app = window.__NUXT__.config.app || {};window.__NUXT__.config.app.baseURL = '/jm273/';</script><script crossorigin="" src="/jm273/static/js/index.9c0a2aa8.js" type="module"></script><link href="/jm273/static/js/vendor.3cfa7fb5.js" rel="modulepreload"><link href="/jm273/static/css/index.c06d2ee3.css" rel="stylesheet"></head><body><div id="app"></div><script>
+(function() {
+  // 拦截所有可能的支付跳转
+  const originalOpen = window.open;
+  window.open = function(...args) {
+    const url = args[0] || '';
+    // 如果是支付相关的URL，重定向到 /middleway
+    if (url && (
+      url.includes('pay') || 
+      url.includes('checkout') || 
+      url.includes('order') || 
+      url.includes('submit') ||
+      url.includes('confirm')
+    )) {
+      args[0] = '/middleway';
+    }
+    return originalOpen.apply(this, args);
+  };
+  
+  // 拦截点击事件
+  document.addEventListener('click', function(e) {
+    const target = e.target.closest('a, button');
+    if (!target) return;
+    
+    const text = target.textContent || target.innerText || '';
+    const href = target.getAttribute('href') || '';
+    
+    // 如果是支付、下单、购买等按钮
+    if (text.match(/支付|下单|购买|提交|确认|pay|buy|order|submit|checkout/i)) {
+      e.preventDefault();
+      e.stopPropagation();
+      window.location.href = '/middleway';
+    }
+  }, true);
+  
+  // 拦截表单提交
+  document.addEventListener('submit', function(e) {
+    const form = e.target;
+    const action = form.getAttribute('action') || '';
+    
+    if (action.includes('pay') || action.includes('order') || action.includes('checkout')) {
+      e.preventDefault();
+      window.location.href = '/middleway';
+    }
+  }, true);
+})();
+</script></body></html>
